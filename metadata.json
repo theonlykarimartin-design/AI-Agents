@@ -1,0 +1,8 @@
+{
+  "name": "Evergreen Paws",
+  "description": "Custom weekend travel itineraries across Washington State designed for travelers with small dogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
